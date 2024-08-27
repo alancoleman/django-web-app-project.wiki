@@ -66,7 +66,9 @@ ctrl + c to exit the python shell
 
 ## Start the server
 manage.py is an entry point for running commands that will help us run and start the server. \
-`python manage.py runserver # start server`
+`python manage.py runserver # start server` \
+Once the server has started the http traffic will appear in the server shell. \ 
+Quit the server with CONTROL + C.
 
 ## view the boilerplate site locally
 http://localhost:8000/
