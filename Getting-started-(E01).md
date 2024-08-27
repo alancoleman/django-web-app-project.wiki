@@ -21,7 +21,7 @@ Pyenv-virtualenv is a pyenv plugin that facilitates the creation and management 
 * https://github.com/pyenv/pyenv-virtualenv/blob/master/README.md
 * https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
 
-# Install required python version with using pyenv
+## Install required python version with using pyenv
 `pyenv install -l # List available versions of Python to install` \
 `pyenv install 3.12.2 # Install Python` \
 `pyenv versions # Show versions `
@@ -33,7 +33,13 @@ https://docs.python.org/3/library/venv.html
 
 `python -m venv nameOfEnvironment # Create virtual environment` \
 `source nameOfEnvironment/bin/activate # Activate virtual environment` \
-`deactivate # Deactivate virtual environment`
+`deactivate # Deactivate virtual environment` \
+
+Listing virtual environments isn't that easy although there is a workaround:
+
+https://stackoverflow.com/questions/60973987/is-there-a-way-to-list-all-python-virtual-environments-created-using-the-venv-mo \
+
+`whereis python`
 
 ## Create requirements files
 Open and IDE and create a requirements directory in the django-website directory
