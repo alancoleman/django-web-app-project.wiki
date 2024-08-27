@@ -42,10 +42,10 @@ Add the following to dev.txt to include everything that is going to be used in p
 `-r prod.txt`
 
 ## Use Pip to install dependencies
-pip is a python package manager
-Pip is included in with Python versions 3.4 and later
-The following command will install requirements for the project
-To start with, nothing will be installed as there are no requirements \
+* pip is a python package manager
+* Pip is included in with Python versions 3.4 and later
+* The following command will install requirements for the project
+* To start with, nothing will be installed as there are no requirements \
 `pip install -r requirements/dev.txt`
 
 
