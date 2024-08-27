@@ -3,9 +3,6 @@ https://www.youtube.com/@hackershack
 ## BASICS (E01)
 https://www.youtube.com/watch?v=rA4X73E_HV0
 
-## How to install ZSH on Ubuntu: 
-https://www.redswitches.com/blog/install-zsh-ubuntu/#:~:text=Zsh%2C%20or%20Z%20Shell%2C%20is,commands%2C%20and%20improved%20customization%20options.
-
 ## Create a directories
 
 `Documents mkdir python` \
@@ -31,37 +28,42 @@ pyenv versions # Show versions
 
 pyenv local 3.12.2 # To use locally
 
-# https://docs.python.org/3/library/venv.html
-python -m venv nameOfEnvironment # Create virtual environment
-source nameOfEnvironment/bin/activate # Activate virtual environment
-deactivate # Deactivate virtual environment
+## Create a virtual environment
+https://docs.python.org/3/library/venv.html
 
-# Open and IDE and create a requirements directory in the django-website directory
-# Create prod.txt and dev.txt
-# Add the following to dev.txt to include everything that is going to be used in prod.txt
--r prod.txt
+`python -m venv nameOfEnvironment # Create virtual environment` \
+`source nameOfEnvironment/bin/activate # Activate virtual environment` \
+`deactivate # Deactivate virtual environment`
 
-# pip is a python package manager
-# Pip is included in with Python versions 3.4 and later
-# The following command will install requirements for the project
-# To start with, nothing will be installed as there are no requirements
-pip install -r requirements/dev.txt
+## Create requirements files
+Open and IDE and create a requirements directory in the django-website directory
+Create prod.txt and dev.txt
+Add the following to dev.txt to include everything that is going to be used in prod.txt \
+`-r prod.txt`
+
+## Use Pip to install dependencies
+pip is a python package manager
+Pip is included in with Python versions 3.4 and later
+The following command will install requirements for the project
+To start with, nothing will be installed as there are no requirements \
+`pip install -r requirements/dev.txt`
 
 
-# Install Django
-(DjangoWebsite) ➜  django-website pip install Django  
+## Install Django
+`django-website pip install Django ` \
 Django==5.0.3 # Add the version name to prod.txt
-# Check that Django is installed
-# Open a python shell
-python
->>> import django
->>> # working
->>> print(django.get_version())
-5.0.3
-### ctrl + c to exit the python shell
+### Check that Django is installed
+Open a python shell
+`python` \
+`>>> import django` \
+`>>> # working` \
+`>>> print(django.get_version())` \
+`5.0.3`
 
-# Start project and observer new directory and files in your IDE
-django-admin startproject hackershack_website
+ctrl + c to exit the python shell
+
+## Start project and observer new directory and files in your IDE
+`django-admin startproject hackershack_website`
 
 # manage.py is an entry point for running commands that will help us run and start the server.
 python manage.py runserver # start server
