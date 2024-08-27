@@ -22,9 +22,9 @@ Pyenv-virtualenv is a pyenv plugin that facilitates the creation and management 
 * https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
 
 # Install required python version with using pyenv
-pyenv install -l # List available versions of Python to install
-pyenv install 3.12.2 # Install Python
-pyenv versions # Show versions 
+`pyenv install -l # List available versions of Python to install` \
+`pyenv install 3.12.2 # Install Python` \
+`pyenv versions # Show versions `
 
 pyenv local 3.12.2 # To use locally
 
