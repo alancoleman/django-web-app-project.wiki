@@ -1,7 +1,6 @@
-https://www.youtube.com/@hackershack
-
-## BASICS (E01)
-https://www.youtube.com/watch?v=rA4X73E_HV0
+## Hackershack
+* How to make a website with Python and Django - BASICS (E01)
+* https://www.youtube.com/watch?v=MbpROY52R7w
 
 ## Create a directories
 
