@@ -67,8 +67,8 @@ ctrl + c to exit the python shell
 `django-admin startproject hackershack_website`
 
 ## Start the server
-manage.py is an entry point for running commands that will help us run and start the server.
-python manage.py runserver # start server
+manage.py is an entry point for running commands that will help us run and start the server. \
+`python manage.py runserver # start server`
 
 ## view the boilerplate site locally
 http://localhost:8000/
