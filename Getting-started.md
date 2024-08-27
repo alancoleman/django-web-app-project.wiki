@@ -18,10 +18,11 @@ Pyenv-virtualenv is a pyenv plugin that facilitates the creation and management 
 * Note the change to the following line from the above tutorial - python3-openssl
 `sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python3-openssl git`
 
-## Install the pyenv virtualenv plugin (Is this necessary)
+## Install the pyenv virtualenv plugin (Is this necessary?)
 * https://github.com/pyenv/pyenv-virtualenv/blob/master/README.md
 * https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
 
+# Install required python version with using pyenv
 pyenv install -l # List available versions of Python to install
 pyenv install 3.12.2 # Install Python
 pyenv versions # Show versions 
