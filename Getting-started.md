@@ -18,9 +18,9 @@ Pyenv-virtualenv is a pyenv plugin that facilitates the creation and management 
 * Note the change to the following line from the above tutorial - python3-openssl
 `sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python3-openssl git`
 
-# Install the pyenv virtualenv plugin
-https://github.com/pyenv/pyenv-virtualenv/blob/master/README.md
-# https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
+## Install the pyenv virtualenv plugin (Is this necessary)
+* https://github.com/pyenv/pyenv-virtualenv/blob/master/README.md
+* https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
 
 pyenv install -l # List available versions of Python to install
 pyenv install 3.12.2 # Install Python
@@ -53,7 +53,7 @@ To start with, nothing will be installed as there are no requirements \
 `django-website pip install Django ` \
 Django==5.0.3 # Add the version name to prod.txt
 ### Check that Django is installed
-Open a python shell
+Open a python shell \
 `python` \
 `>>> import django` \
 `>>> # working` \
@@ -65,6 +65,9 @@ ctrl + c to exit the python shell
 ## Start project and observer new directory and files in your IDE
 `django-admin startproject hackershack_website`
 
-# manage.py is an entry point for running commands that will help us run and start the server.
+## Start the server
+manage.py is an entry point for running commands that will help us run and start the server.
 python manage.py runserver # start server
-# observe boilerplate site at http://localhost:8000/
+
+## view the boilerplate site locally
+http://localhost:8000/
