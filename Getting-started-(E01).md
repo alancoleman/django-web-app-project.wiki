@@ -90,13 +90,22 @@ If something goes wrong the server may hang, in which case CONTROL + C will not 
 
 Show current services by running `ps` in the terminal. Which may output something like the following:
 
-(DjangoWebsite@3.12.2) ➜  django-website git:(main) ✗ ps                        
-    PID TTY          TIME CMD
-3872078 pts/5    00:00:00 bash
-3872956 pts/5    00:00:01 zsh
-4075605 pts/5    00:00:00 python
-4083104 pts/5    00:00:01 python
-4097738 pts/5    00:00:00 ps
+* (DjangoWebsite@3.12.2) ➜  django-website git:(main) ✗ ps                        
+*     PID TTY          TIME CMD
+* 3872078 pts/5    00:00:00 bash
+* 3872956 pts/5    00:00:01 zsh
+* 4075605 pts/5    00:00:00 python
+* 4083104 pts/5    00:00:01 python
+* 4097738 pts/5    00:00:00 ps
+
+Identify the process to kill and do so using the following command:
+
+`kill -9 4075605`
+
+Notice the PID in the command above.
+
+
+
 
 
 
