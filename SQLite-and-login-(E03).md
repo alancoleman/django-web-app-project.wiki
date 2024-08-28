@@ -60,6 +60,21 @@ At this stage, rather than build a registration form we can make use of a Python
 
 `python manage.py createsuperuser`
 
+Once a user has been created, observe the entry in the database.
+
+### navbar.html
+Django inject a user into all of the html templates, this means that a signed in user can be accessed directly in each template. Observe this in navbar.html.
+
+### settings.py
+Add Django authentication settings to settings.py. These will automatically handle user requests. 
+
+### Login next page
+At this point a query string can be used to redirect a successful login to a chosen page. Here's an example:
+
+http://localhost:8000/accounts/login?next=/about
+
+
+
 
 
 
