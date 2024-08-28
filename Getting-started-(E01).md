@@ -55,6 +55,7 @@ Add the following to dev.txt to include everything that is going to be used in p
 
 
 ## Install Django
+https://www.djangoproject.com/ \
 `django-website pip install Django ` \
 Add the version name to prod.txt (Django==5.0.3)
 ### Check that Django is installed
