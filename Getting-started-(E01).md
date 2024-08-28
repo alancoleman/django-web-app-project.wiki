@@ -45,7 +45,10 @@ https://stackoverflow.com/questions/60973987/is-there-a-way-to-list-all-python-v
 Open and IDE and create a requirements directory in the django-website directory
 Create prod.txt and dev.txt
 Add the following to dev.txt to include everything that is going to be used in prod.txt \
-`-r prod.txt`
+`-r prod.txt` \
+At his stage the two environment requirement files will look like this:
+* https://github.com/alancoleman/django-web-app-project/commit/9d32aec68f8ab962a7ed4a08c662f56dc0ca93cf#diff-2676271ded3ba0170b6048b4fda0af7d5fcad17157ea8a1f217dfb505d8120a9
+* https://github.com/alancoleman/django-web-app-project/commit/9d32aec68f8ab962a7ed4a08c662f56dc0ca93cf#diff-1c90f40415dbd6c8803bc1d2558cb1ce28a4c46ce19832decc7af3550ec0a080
 
 ## Use Pip to install dependencies
 * pip is a python package manager and is included in with Python versions 3.4 and later
