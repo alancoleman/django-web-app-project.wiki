@@ -32,4 +32,9 @@ The migrate command above will create everything required in terms of database t
 
 Once this has been run, check the database and observe the tables. Also on `python manage.py runserver` the errors will no longer appear.
 
+## Authentication
+
+Django has user authentication built in. In the settings.py file observe the following Application definition:
+
+`'django.contrib.auth.middleware.AuthenticationMiddleware',`
 
