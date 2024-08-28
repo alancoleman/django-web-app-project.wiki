@@ -2,6 +2,11 @@
 * How to make a website with Python and Django - BASICS (E01)
 * https://www.youtube.com/watch?v=MbpROY52R7w
 
+## pyenv tags in the terminal
+If zsh ("zeesh") is being used in the terminal there is a scrip that needs to be added to the  ~/.zshrc file: \
+
+https://github.com/alancoleman/django-web-app-project/blob/main/scripts/show_virtualenv_tag.sh
+
 ## Create a directories
 
 `Documents mkdir python` \
