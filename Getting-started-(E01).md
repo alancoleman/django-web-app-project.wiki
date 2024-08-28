@@ -82,3 +82,7 @@ Quit the server with CONTROL + C.
 
 ## view the boilerplate site locally
 http://localhost:8000/
+
+## Commit the project to Git
+At this stage the project should look somthing like this:
+https://github.com/alancoleman/django-web-app-project/commit/9d32aec68f8ab962a7ed4a08c662f56dc0ca93cf
