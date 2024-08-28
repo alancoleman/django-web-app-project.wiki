@@ -85,6 +85,22 @@ manage.py is an entry point for running commands that will help us run and start
 Once the server has started the http traffic will appear in the server shell. \ 
 Quit the server with CONTROL + C.
 
+## Stopping the server in case of hanging
+If something goes wrong the server may hang, in which case CONTROL + C will not work.
+
+Show current services by running `ps` in the terminal. Which may output something like the following:
+
+(DjangoWebsite@3.12.2) ➜  django-website git:(main) ✗ ps                        
+    PID TTY          TIME CMD
+3872078 pts/5    00:00:00 bash
+3872956 pts/5    00:00:01 zsh
+4075605 pts/5    00:00:00 python
+4083104 pts/5    00:00:01 python
+4097738 pts/5    00:00:00 ps
+
+
+
+
 ## view the boilerplate site locally
 http://localhost:8000/
 
