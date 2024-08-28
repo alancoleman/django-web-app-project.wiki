@@ -40,4 +40,27 @@ Django has user authentication built in. In the settings.py file observe the fol
 
 This saves information in a session cookie. That information informs that app of something to look up in the database when dealing with an http request, like identity etc.
 
-Note also the installed apps that Django comes bundled with `'django.contrib.admin',`
+Note also the installed apps that Django comes bundled with `'django.contrib.auth'`. The Auth app is going to be used in this tutorial so ensure that it is available.
+
+## Login pages
+
+Add a new template folder called accounts, with 2 new pages for login and profile. These can be seen in the commit at the bottom of this page.
+
+Update urls.py with Django Authentication module and accounts login and logout urlpatterns.
+
+### login.html
+In the form, note the `{% csrf_token %}`, this prevents the application being called from other websites. This will need to be used whenever submitting form data in a page.
+
+Note `{{ form.as_p }}`, the Django module provides a default form that can be used. This can be customised at a later date.
+
+Login will not work at this stage because there are no users in the database.#
+
+### Creating a user
+At this stage, rather than build a registration form we can make use of a Python command to create a user:
+
+`python manage.py createsuperuser`
+
+
+
+
+
