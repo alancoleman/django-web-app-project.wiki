@@ -104,12 +104,6 @@ Identify the process to kill and do so using the following command:
 
 Notice the PID in the command above.
 
-
-
-
-
-
-
 ## view the boilerplate site locally
 http://localhost:8000/
 
