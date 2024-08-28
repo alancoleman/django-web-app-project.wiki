@@ -11,3 +11,10 @@ Django has a concept of templated html files. A template is created called base.
 
 ## Settings
 Update the path to the templates folder by building a path using `PROJECT_DIR = os.path.join(BASE_DIR, "hackershack_websit` and adding to the template settings `'DIRS': [os.path.join(PROJECT_DIR, "templates")],`
+
+## view the boilerplate site locally
+http://localhost:8000/about
+
+## Commit the project to Git
+At this stage the project should look somthing like this:
+https://github.com/alancoleman/django-web-app-project/commit/15561cc41fea872aeacdf5d71e21070855e22dfd
