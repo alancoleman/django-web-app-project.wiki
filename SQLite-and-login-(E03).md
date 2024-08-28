@@ -30,5 +30,6 @@ The migrate command above will create everything required in terms of database t
 *   Applying auth.0012_alter_user_first_name_max_length... OK
 *   Applying sessions.0001_initial... OK
 
+Once this has been run, check the database and observe the tables. Also on `python manage.py runserver` the errors will no longer appear.
 
 
