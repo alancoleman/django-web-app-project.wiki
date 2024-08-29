@@ -5,3 +5,5 @@ There are two dependencies that can be used to aid development, Black and mypy. 
 `black==19.10b0` \
 `mypy==0.782`
 
+Black will make code a little cleaner and typesafe. mypy adds code hinting.
+
