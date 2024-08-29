@@ -73,8 +73,9 @@ At this point a query string can be used to redirect a successful login to a cho
 
 http://localhost:8000/accounts/login?next=/about
 
-
-
+## Commit the project to Git
+At this stage the project should look somthing like this:
+https://github.com/alancoleman/django-web-app-project/commit/d377a7da70d75843b42092de79fab8fe8caf53a6
 
 
 
