@@ -7,3 +7,15 @@ There are two dependencies that can be used to aid development, Black and mypy. 
 
 Black will make code a little cleaner and typesafe. mypy adds code hinting.
 
+## Apps
+
+The application currently uses only third party apps, however apps can be developed for use with a project in house.
+
+### Create a new app
+
+1. Create a new apps folder with directories for `accounts` and `public` apps
+2. Create the public app using `python manage.py startapp public hackershack_website/apps/public`
+3. Create the accounts app using `python manage.py startapp accounts hackershack_website/apps/accounts`
+4. Observe the new files that have been added to the directory
+
+
