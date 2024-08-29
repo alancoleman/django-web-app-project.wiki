@@ -18,7 +18,7 @@ The application currently uses only third party apps, however apps can be develo
 3. Create the accounts app using `python manage.py startapp accounts hackershack_website/apps/accounts`
 4. Observe the new files that have been added to the directory
 
-## Public app
+## Public and account apps
 
 Start by moving routes into the public app. 
 
@@ -26,3 +26,13 @@ Start by moving routes into the public app.
 2. Update main app views.py. Note the modification of the path with the empty route URL. It uses the new include function and passes a modular path the the public app
 3. Update the Django Auth Settings in settings.py to use the public app routes
 4. Do the same for the accouts app
+
+## Models
+
+Take a look at the SQLite database tables and note the auth tables that were created when a migrate command was previously run on the database. They were all created by Django models and will be used to interface with the database through the app code.
+
+As an example a model is going to be created that adds additional functionality to the users profile. To do this a model will need to be defined in the accounts app.
+
+Observe models.py in the accounts app. Whenever a model is added to this file and migration is run, Django will create a script which will tell the program how to create tables in the database that will support that model.
+
+
