@@ -18,4 +18,9 @@ The application currently uses only third party apps, however apps can be develo
 3. Create the accounts app using `python manage.py startapp accounts hackershack_website/apps/accounts`
 4. Observe the new files that have been added to the directory
 
+## Public app
 
+Start by moving routes into the public app. 
+
+1. Update public views.py and urls.py with public url routes
+2. Update main app views.py. Note the modification of the path with the empty route URL. It uses the new include function and passes a modular path the the public app
