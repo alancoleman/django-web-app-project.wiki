@@ -24,5 +24,5 @@ Start by moving routes into the public app.
 
 1. Update public views.py and urls.py with public url routes
 2. Update main app views.py. Note the modification of the path with the empty route URL. It uses the new include function and passes a modular path the the public app
-3. Update the Django Auth Settings in settings.py touse the public app routes
+3. Update the Django Auth Settings in settings.py to use the public app routes
 4. Do the same for the accouts app
