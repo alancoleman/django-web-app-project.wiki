@@ -65,5 +65,10 @@ In this example the accounts model will be registered with the Admin interface b
 
 Models can be updated and migrated during development.
 
+## Adding data to site
+
+Since the Admin interface has been updated and additional data is now being collected, the next step is to display that data in the profile that was created earlier.
+
+Update the templates/accounts/profile.html with html and embedded python to access the data.
 
 
