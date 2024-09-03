@@ -52,6 +52,10 @@ If `python manage.py runserver` is run an error will be returned referencing an 
 
 Apply migrations by running `python manage.py migrate`. If the operation is successful the new tables will be available in the database. Notice the naming convention of the new tables with reference to the module app that they apply to.
 
+### Migration files
+
+If the database were deleted then the running the migration commands would rebuild the database tables, however there would be no data. There can be more than one migration file, in fact a new one is created every time `python manage.py makemigrations` is run and something new is picked up.
+
 ## Admin interface
 http://localhost:8000/admin/
 
@@ -59,7 +63,7 @@ This is the Django admin interface, not that created by the apps in the example 
 
 In this example the accounts model will be registered with the Admin interface by updating apps/accounts/admin.py with the models.
 
-
+Models can be updated and migrated during development.
 
 
 
