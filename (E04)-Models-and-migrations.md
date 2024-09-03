@@ -27,6 +27,15 @@ Start by moving routes into the public app.
 3. Update the Django Auth Settings in settings.py to use the public app routes
 4. Do the same for the accouts app
 
+### Module configuration error
+
+On starting the server an error may appear regarding the accounts module. This can be rectified by ensuring that the name of the module is the same in settings.py as it is in apps/accounts/apps.py. In this scenario it is `hackershack_website.apps.accounts`.
+
+This issue has been successfully documented below.
+
+https://stackoverflow.com/questions/71529767/django-core-exceptions-improperlyconfigured-cannot-import-apps-accounts-ch
+
+
 ## Models
 
 Take a look at the SQLite database tables and note the auth tables that were created when a migrate command was previously run on the database. They were all created by Django models and will be used to interface with the database through the app code.
