@@ -55,7 +55,11 @@ Apply migrations by running `python manage.py migrate`. If the operation is succ
 ## Admin interface
 http://localhost:8000/admin/
 
-This is the Django admin interface, not that created by the apps in the example above. However this interface can be used to update models created in other apps.
+This is the Django admin interface, not that created by the apps in the example above. However this interface can be used to update models created in other apps. To do that you'll need to register your app with the Django interface.
+
+In this example the accounts model will be registered with the Admin interface by updating apps/accounts/admin.py with the models.
+
+
 
 
 
