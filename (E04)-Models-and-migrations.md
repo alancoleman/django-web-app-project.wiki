@@ -50,6 +50,6 @@ At this stage `python manage.py makemigrations` can be run in the terminal, this
 
 If `python manage.py runserver` is run an error will be returned referencing an unapplied migration.
 
-Apply migrations by running `python manage.py migrate`.
+Apply migrations by running `python manage.py migrate`. If the operation is successful the new tables will be available in the database.
 
 
