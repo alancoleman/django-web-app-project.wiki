@@ -42,6 +42,12 @@ Take a look at the SQLite database tables and note the auth tables that were cre
 
 As an example a model is going to be created that adds additional functionality to the users profile. To do this a model will need to be defined in the accounts app.
 
-Observe models.py in the accounts app. Whenever a model is added to this file and migration is run, Django will create a script which will tell the program how to create tables in the database that will support that model.
+Observe models.py in the accounts app. Whenever a model is added to this file and migration is run, Django will create a script which will tell the program how to create tables in the database that will support that model. 
+
+At this stage we haven't registered this app with the Django project, so restarting the the server with the code present won't do anything. Register the app by adding the app name to INSTALLED_APPS in settings.py, something like this `"hackershack_website.apps.accounts"`.
+
+At this stage `python manage.py makemigrations` can be run in the terminal, this will build a migrations script that will appear in the /migrations directory. The migrations output is system generated code that can be changed by the user.
+
+If python manage.py runserver is run an error will be returned referencing an unapplied migration.
 
 
