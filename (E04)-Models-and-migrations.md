@@ -48,6 +48,8 @@ At this stage we haven't registered this app with the Django project, so restart
 
 At this stage `python manage.py makemigrations` can be run in the terminal, this will build a migrations script that will appear in the /migrations directory. The migrations output is system generated code that can be changed by the user.
 
-If python manage.py runserver is run an error will be returned referencing an unapplied migration.
+If `python manage.py runserver` is run an error will be returned referencing an unapplied migration.
+
+Apply migrations by running `python manage.py migrate`.
 
 
