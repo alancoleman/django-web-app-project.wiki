@@ -50,6 +50,12 @@ At this stage `python manage.py makemigrations` can be run in the terminal, this
 
 If `python manage.py runserver` is run an error will be returned referencing an unapplied migration.
 
-Apply migrations by running `python manage.py migrate`. If the operation is successful the new tables will be available in the database.
+Apply migrations by running `python manage.py migrate`. If the operation is successful the new tables will be available in the database. Notice the naming convention of the new tables with reference to the module app that they apply to.
+
+## Admin interface
+http://localhost:8000/admin/
+
+This is the Django admin interface, not that created by the apps in the example above. However this interface can be used to update models created in other apps.
+
 
 
