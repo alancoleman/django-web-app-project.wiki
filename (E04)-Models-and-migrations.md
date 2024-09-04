@@ -69,7 +69,7 @@ Models can be updated and migrated during development.
 
 Since the Admin interface has been updated and additional data is now being collected, the next step is to display that data in the profile that was created earlier.
 
-Update the templates/accounts/profile.html with html and embedded python to access the data. This example in particular is a good way of accessing content that has been described in the models.
+Update the `templates/accounts/profile.html` with html and embedded python to access the data. This example in particular is a good way of accessing content that has been described in the models.
 
 
 
