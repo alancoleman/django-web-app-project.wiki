@@ -37,6 +37,11 @@ Above, a Docker image was created for the sample application. This Docker image 
 1. Run the `make compose-start` command to create and start a container.
 2. Observe the container in Docker Desktop or run `docker ps -all` in the terminal
 
+## Hot reload
+In this example the docker compose file uses the `x-service-volumes` variable to allow for hot reload. This means that if the code is updated in the codebase then the application updates in the container. The only reason there would be to build an image would be a change in the dependencies.
+
+Update a python file in the codebase and observer to container output react accordingly.
+
 
 
 
