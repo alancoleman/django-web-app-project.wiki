@@ -26,5 +26,5 @@ PostgeSQL will create a volume when it is created to store the data, this volume
 4. Run `make compose-stop`
 5. Run `make compose-start`
 6. Run the above stop and start migrations again and notice that it doesn't run the migrations
-7. Run docker voume ls and observe the previous volumes with random string titles and the new volume with db-data in the title
+7. Run `docker volume ls` and observe the previous volumes with random string titles and the new volume with db-data in the title
 
