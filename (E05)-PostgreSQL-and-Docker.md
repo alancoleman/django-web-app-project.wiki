@@ -29,7 +29,19 @@ To create a production image run the `make build-prod` command which relates to 
 Above, a Docker image was created for the sample application. This Docker image is going to be running inside a container, which as we know is not a virtual machine but similar. To control the image and run migrations a Docker compose file can be used, for example spinning up another image for a database. This consolidates commands that may have to be run sequentially in a set of terminal tabs.
 
 1. Build a docker-compose.yml file, see the example, initially it will be without the PostgreSQL Database
-2. Add a `compose start:` Docker Compose CLI command to the Makefile
+2. Add a `compose-start:` Docker Compose CLI command to the Makefile
+3. Add a `compose-stop:` Docker Compose CLI command to the Makefile
+4. Add a `compose-manage-py:` Docker Compose CLI command to the Makefile
+
+### Notes on compose-manage-py
+This command allows the running of an arbitrary services:
+
+`compose-manage-py:`
+	`docker compose run --rm $(options) website python manage.py $(cmd)`
+
+It could for example be used to run make migrations by running the following in the terminal:
+
+`make compose-manage-py cmd="makemigrations" `
 
 # Create a container
 ## Use Docker compose to create a container
