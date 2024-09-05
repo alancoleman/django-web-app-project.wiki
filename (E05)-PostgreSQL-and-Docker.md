@@ -31,6 +31,13 @@ Above, a Docker image was created for the sample application. This Docker image 
 1. Build a docker-compose.yml file, see the example, initially it will be without the PostgreSQL Database
 2. Add a `compose start:` Docker Compose CLI command to the Makefile
 
+# Create a container
+## Use Docker compose to create a container
+
+1. Run the `make compose-start` command to create and start a container.
+2. Observe the container in Docker Desktop or run `docker ps -all` in the terminal
+
+
 
 
 
