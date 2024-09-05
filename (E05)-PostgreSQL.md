@@ -28,3 +28,12 @@ PostgeSQL will create a volume when it is created to store the data, this volume
 6. Run the above stop and start migrations again and notice that it doesn't run the migrations, this is because the volume that's been described before is being reused
 7. Run `docker volume ls` and observe the previous volumes with random string titles and the new volume with db-data in the title
 
+## Add a new admin user
+
+Use the make compose-manage-py command to create a new superuser:
+
+`make compose-manage-py cmd="createsuperuser"`
+
+
+
+
