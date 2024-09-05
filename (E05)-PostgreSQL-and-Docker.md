@@ -42,6 +42,11 @@ In this example the docker compose file uses the `x-service-volumes` variable to
 
 Update a python file in the codebase and observer to container output react accordingly.
 
+## Stop a container
+1. Run the `make compose-stop` command to create and start a container.
+2. Observe the containers in Docker Desktop or run `docker ps -all` in the terminal
+
+
 
 
 
