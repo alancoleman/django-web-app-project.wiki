@@ -16,7 +16,10 @@ This occurs because the base image does not satisfy the requirement for Django 5
 run `make build` in the terminal and observe the newly created image in Docker Desktop or by running `docker images` in the terminal.
 
 ### Targeting different images in Dockerfile
+
 Different images can be built from the same Dockerfile by targeting when running a Docker command. In this project example the first image to be defined is the production image, the second is development. It stands to reason that for development everything that is required for production will be required and probably some more.
 
 With the above in mind and given that Dockerfile runs sequentially, not specifying a target will create production and overwrite with what is required for development. To create a development image run the `make build` command which relates to something like this in the Makefile:  `docker build --force-rm $(options) -t hackershack-website-tutorial:latest .`
+
+To create a production image run the `make build-prod` command which relates to something like this in the Makefile:  `	$(MAKE) build options="--target production"` Note the target options that weren't present when building development. In this scenario the production image will build and will stop before the development overwrite.
 
