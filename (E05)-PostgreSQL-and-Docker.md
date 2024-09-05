@@ -46,6 +46,35 @@ Update a python file in the codebase and observer to container output react acco
 1. Run the `make compose-stop` command to create and start a container.
 2. Observe the containers, or lack of them, in Docker Desktop or run `docker ps -all` in the terminal
 
+# Additional migrations before the website starts
+
+At this stage in the project we're not using a postgreSQL database, still the sqlite file. The database migrations that have previously been ran in the terminal with the `python manage.py migrate` command, can now be added to Docker Compose.
+
+Restart the container using the`make compose-start` command and observe the migrations in the terminal output.
+
+The docker-compose.yml service should now look something like this:
+`services:
+  website:
+    # Docker image name with tag
+    image: hackershack-website-tutorial:latest
+    # Command for service to run inside the image. Note the port mapping
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes: *service-volumes
+    #environment: *app-variables
+    # Run the db migration first
+    depends_on:
+      - db_migrate
+    # Map the port in the container to the port in the local machine
+    ports:
+      - "8000:8000"
+
+  db_migrate:
+    image: hackershack-website-tutorial:latest
+    command: python manage.py migrate
+    volumes: *service-volumes`
+
+
+
 
 
 
