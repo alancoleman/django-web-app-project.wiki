@@ -22,5 +22,5 @@ PostgeSQL will create a volume when it is created to store the data, this volume
 
 1. Open `docker-compose.yml`
 2. Update the postgres service with the name of the volume
-3. Create another top level key called `volumes` and reference the volume specified above
+3. Create another top level key called `volumes` and reference the volume specified above as the empty key
 
