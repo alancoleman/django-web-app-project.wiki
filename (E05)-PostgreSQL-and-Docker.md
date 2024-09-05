@@ -6,6 +6,8 @@ When building an Docker image the process will look for `dockerfile` by default.
 Rather than run a Docker command, which can be a little longwinded, a makefile will contain multiple alias for the various Docker commands.
 
 ### Base image error
-FROM python:3-slim as production
-FROM python:3.7-slim as production
-FROM python:3-slim as production
+
+When attempting to run a build Docker command there may be an error with the example code that looks something like the following: `ERROR: No matching distribution found for Django==5.0.3` \
+
+This occurs because the base image does not satisfy the requirement for Django 5.0.3. In this scenario the base images is changed from `python:3.7-slim` to `python:3-slim`
+
