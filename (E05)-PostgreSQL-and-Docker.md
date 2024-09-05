@@ -11,3 +11,7 @@ When attempting to run a build Docker command there may be an error with the exa
 
 This occurs because the base image does not satisfy the requirement for Django 5.0.3. In this scenario the base images is changed from `python:3.7-slim` to `python:3-slim`
 
+### Build an image
+
+run `make build` in the terminal and observe the newly created image in Docker Desktop or by running `docker images` in the terminal.
+
