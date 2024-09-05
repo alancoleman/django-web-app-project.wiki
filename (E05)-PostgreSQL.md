@@ -14,7 +14,7 @@ Start by spinning up an instance of PostgreSQL in a Docker container.
 6. Update `requirements/prod.txt` with PostgreSQL
 7. Update `Dockerfile` with system dependencies, inlcuding PostgreSQL
 8. Run `make build` command to build the dev image
-9. Run make compose-start and watch the database start in the terminal. There may be some race issues when creating the first time around.
+9. Run `make compose-start` and watch the database start in the terminal. There may be some race issues when creating the first time around.
 
 ## Volume persistence
 
@@ -23,4 +23,8 @@ PostgeSQL will create a volume when it is created to store the data, this volume
 1. Open `docker-compose.yml`
 2. Update the postgres service with the name of the volume
 3. Create another top level key called `volumes` and reference the volume specified above as the empty key
+4. Run `make compose-stop`
+5. Run `make compose-start`
+6. Run the above stop and start migrations again and notice that it doesn't run the migrations
+7. Run docker voume ls and observe the previous volumes with random string titles and the new volume with db-data in the title
 
