@@ -18,5 +18,5 @@ run `make build` in the terminal and observe the newly created image in Docker D
 ### Targeting different images in Dockerfile
 Different images can be built from the same Dockerfile by targeting when running a Docker command. In this project example the first image to be defined is the production image, the second is development. It stands to reason that for development everything that is required for production will be required and probably some more.
 
-With the above in mind and given that Dockerfile runs sequentially, not specifying a target will create production and overwrite with what is required for development. To create a development image run the `make build` command. 
+With the above in mind and given that Dockerfile runs sequentially, not specifying a target will create production and overwrite with what is required for development. To create a development image run the `make build` command which relates to something like this in the Makefile:  `docker build --force-rm $(options) -t hackershack-website-tutorial:latest .`
 
