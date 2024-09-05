@@ -25,3 +25,9 @@ With the above in mind and given that Dockerfile runs sequentially, not specifyi
 ### Development
 To create a production image run the `make build-prod` command which relates to something like this in the Makefile:  `	$(MAKE) build options="--target production"` Note the target options that weren't present when building development. In this scenario the production image will build and will stop before the development overwrite.
 
+## Docker compose
+Above, a Docker image was created for the sample application. This Docker image is going to be running inside a container, which as we know is not a virtual machine but similar. To control the image and run migrations a Docker compose file can be used, for example spinning up another image for a database. This consolidates commands that may have to be run sequentially in a set of terminal tabs.
+
+
+
+
