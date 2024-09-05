@@ -1,1 +1,1 @@
-The data needs to be moved to a database that can sit outside of the codebase, otherwise the data may not persist when containers are created and destroyed.
+The data needs to be moved to a database that can sit outside of the codebase, otherwise the data may not persist when containers are created and destroyed. Also, a file database will not handle multiple connections that well.
