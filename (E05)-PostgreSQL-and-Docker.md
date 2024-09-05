@@ -1,8 +1,8 @@
-## Create a Docker image
-### Create a Docker file
+# Create a Docker image
+## Create a Docker file
 When building an Docker image the process will look for `dockerfile` by default. A different filename can be specified when running a build image command if necessary or required.
 
-### Create a makefile
+## Create a makefile
 Rather than run a Docker command, which can be a little longwinded, a makefile will contain multiple alias for the various Docker commands.
 
 ### Base image error
@@ -11,15 +11,17 @@ When attempting to run a build Docker command there may be an error with the exa
 
 This occurs because the base image does not satisfy the requirement for Django 5.0.3. In this scenario the base images is changed from `python:3.7-slim` to `python:3-slim`
 
-### Build an image
+## Build an image
 
 run `make build` in the terminal and observe the newly created image in Docker Desktop or by running `docker images` in the terminal.
 
-### Targeting different images in Dockerfile
+## Targeting different images in Dockerfile
 
 Different images can be built from the same Dockerfile by targeting when running a Docker command. In this project example the first image to be defined is the production image, the second is development. It stands to reason that for development everything that is required for production will be required and probably some more.
 
+### Production
 With the above in mind and given that Dockerfile runs sequentially, not specifying a target will create production and overwrite with what is required for development. To create a development image run the `make build` command which relates to something like this in the Makefile:  `docker build --force-rm $(options) -t hackershack-website-tutorial:latest .`
 
+### Development
 To create a production image run the `make build-prod` command which relates to something like this in the Makefile:  `	$(MAKE) build options="--target production"` Note the target options that weren't present when building development. In this scenario the production image will build and will stop before the development overwrite.
 
