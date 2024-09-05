@@ -53,25 +53,7 @@ At this stage in the project we're not using a postgreSQL database, still the sq
 Restart the container using the`make compose-start` command and observe the migrations in the terminal output.
 
 The docker-compose.yml service should now look something like this:
-`services:
-  website:
-    # Docker image name with tag
-    image: hackershack-website-tutorial:latest
-    # Command for service to run inside the image. Note the port mapping
-    command: python manage.py runserver 0.0.0.0:8000
-    volumes: *service-volumes
-    #environment: *app-variables
-    # Run the db migration first
-    depends_on:
-      - db_migrate
-    # Map the port in the container to the port in the local machine
-    ports:
-      - "8000:8000"
 
-  db_migrate:
-    image: hackershack-website-tutorial:latest
-    command: python manage.py migrate
-    volumes: *service-volumes`
 
 
 
