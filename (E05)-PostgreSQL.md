@@ -6,7 +6,7 @@ Swapping Sqlite out for PostgreSQL is fairly simple.
 
 Start by spinning up an instance of PostgreSQL in a Docker container.
 
-1. Open `docker-compse.yml`
+1. Open `docker-compose.yml`
 2. Add another service under website and db_migrate called postgres
 3. Add the database variables
 4. Open `settings.py` in the Django app
@@ -15,4 +15,12 @@ Start by spinning up an instance of PostgreSQL in a Docker container.
 7. Update `Dockerfile` with system dependencies, inlcuding PostgreSQL
 8. Run `make build` command to build the dev image
 9. Run make compose-start and watch the database start in the terminal. There may be some race issues when creating the first time around.
+
+## Volume persistence
+
+PostgeSQL will create a volume when it is created to store the data, this volume will not persist so when the PostgreSQL container is recreated a new database will be built with a new empty volume with a randon name, and of course, not data.
+
+1. Open `docker-compose.yml`
+2. Update the postgres service with the name of the volume
+3. Create another top level key called `volumes` and reference the volume specified above
 
