@@ -7,7 +7,7 @@ Rather than run a Docker command, which can be a little longwinded, a makefile w
 
 ### Base image error
 
-When attempting to run a build Docker command there may be an error with the example code that looks something like the following: `ERROR: No matching distribution found for Django==5.0.3` \
+When attempting to run a build Docker command there may be an error with the example code that looks something like the following: `ERROR: No matching distribution found for Django==5.0.3`
 
 This occurs because the base image does not satisfy the requirement for Django 5.0.3. In this scenario the base images is changed from `python:3.7-slim` to `python:3-slim`
 
