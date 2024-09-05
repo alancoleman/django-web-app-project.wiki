@@ -44,7 +44,7 @@ Update a python file in the codebase and observer to container output react acco
 
 ## Stop a container
 1. Run the `make compose-stop` command to create and start a container.
-2. Observe the containers in Docker Desktop or run `docker ps -all` in the terminal
+2. Observe the containers, or lack of them, in Docker Desktop or run `docker ps -all` in the terminal
 
 
 
