@@ -34,6 +34,12 @@ Use the make compose-manage-py command to create a new superuser:
 
 `make compose-manage-py cmd="createsuperuser"`
 
+## View the PostgreSQL database
+There is a PostgreSQL extension for Azure Data Studio, install the connection and connect using the connection settings set above.
+
+When making a connection take the following into account:
+1. Host IP Address: 0.0.0.0
+2. Port: 5432
 
 
 
