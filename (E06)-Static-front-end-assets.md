@@ -25,6 +25,8 @@ Free themes can be downloaded to use, there are some paid themes too if required
 2. Paste the dependencies above into the head of `templates/base.html`, remove the duplicated header if necessary
 3. Add `{% load static %}` to the top of `templates/base.html`
 4. Update any `href` with the static functionality tested above `href="{% static 'theme/css/styles.css' %}"` 
+5. Open `static/theme/index.html` and copy the header js dependencies
+6. Paste the js dependencies to the bottom of `templates/base.html`
 
 
 
