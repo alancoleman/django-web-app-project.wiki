@@ -28,6 +28,7 @@ Free themes can be downloaded to use, there are some paid themes too if required
 5. Open `static/theme/index.html` and copy the header js dependencies
 6. Paste the js dependencies to the bottom of `templates/base.html`
 7. Update any `src` with the static functionality used above `src="{% static 'theme/js/scripts.js' %}"`
+8. Use developer tools to ensure that css and js are loading, there will probably be an error if not
 
 
 
