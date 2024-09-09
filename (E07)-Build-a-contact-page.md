@@ -8,3 +8,8 @@
 6. Update `apps/contact/urls.py` with the relevant content from `apps/public/urls.py`
 7. Update `apps/contact/views.py` with the relevant content from `apps/public/views.py`
 8. update `urls.py` with a path to the new app
+
+## Create the form
+
+1. Extend the Django forms class in `apps/contact/forms.py` with the form fields
+2. Import the form created above into `apps/contact/views.py`
