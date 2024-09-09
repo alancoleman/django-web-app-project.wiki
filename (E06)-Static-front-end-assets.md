@@ -19,7 +19,7 @@ Free themes can be downloaded to use, there are some paid themes too if required
 3. Add an image to the html referencing an image in the new theme and using the static asset loaded at the top of the page. `<img class="masthead-avatar mb-5" src="{% static 'theme/assets/img/avataaars.svg' %}" alt="..." />`
 4. Restart the server and observe the image in the browser.
 
-### Start using the Bootstrap theme
+### Start using the Bootstrap theme dependencies
 
 1. Open `static/theme/index.html` and copy the header css and js dependencies
 2. Paste the dependencies above into the head of `templates/base.html`, remove the duplicated header if necessary
@@ -30,5 +30,8 @@ Free themes can be downloaded to use, there are some paid themes too if required
 7. Update any `src` with the static functionality used above `src="{% static 'theme/js/scripts.js' %}"`
 8. Use developer tools to ensure that css and js are loading, there will probably be an error if not
 
+### Navigation
 
+1. Open `static/theme/index.html` and copy the nav elements
+2. Copy into `templates/base.html` and observe in the browser, should be responsive
 
