@@ -36,4 +36,6 @@ Free themes can be downloaded to use, there are some paid themes too if required
 2. Copy into `templates/base.html` and observe in the browser, should be responsive
 3. Code out scrollspy in `js/scripts.js` This is for single page navigation which isn't being used in this project
 4. Create `themes/css` to overide the Bootstrap CSS file in `static/theme/css`
-5. 
+5. Add the new stylesheet to `base.html` to overide the Bootstrap styles
+6. Add `id="main"` to to `main` tag in `templates/base.html`
+7. Update with any other styles required
