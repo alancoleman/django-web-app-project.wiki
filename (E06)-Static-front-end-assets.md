@@ -39,3 +39,4 @@ Free themes can be downloaded to use, there are some paid themes too if required
 5. Add the new stylesheet to `base.html` to overide the Bootstrap styles
 6. Add `id="main"` to to `main` tag in `templates/base.html`
 7. Update with any other styles required
+8. Add fonts if necessary
