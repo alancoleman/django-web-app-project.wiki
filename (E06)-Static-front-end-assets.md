@@ -34,4 +34,5 @@ Free themes can be downloaded to use, there are some paid themes too if required
 
 1. Open `static/theme/index.html` and copy the nav elements
 2. Copy into `templates/base.html` and observe in the browser, should be responsive
+3. Code out scrollspy in js/scripts.js. This is for single page navigation which isn't being used in this project
 
