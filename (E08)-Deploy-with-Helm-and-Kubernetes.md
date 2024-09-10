@@ -45,8 +45,11 @@ Contains various yaml files
 Map the local port to the port running on the pod.
 
 1. Run `kubectl port-forward django-tutorial-django-website-5b8d88fc9f-5pch2 8080:80`
+2. Navigate to http://localhost:8080/ in a browser to see the nginx server working
 
 In the above command the local port 8080 is mapped to the port running on the pod. The pod container port can be located in `helm/django-website/templates/deployment.yaml`. The value may be referenced to `helm/django-website/values.yaml` 
+
+3. Kill the port forward with CTRL + C
 
 
 
