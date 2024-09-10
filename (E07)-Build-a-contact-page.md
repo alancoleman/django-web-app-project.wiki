@@ -14,7 +14,8 @@
 1. Extend the Django forms class in `apps/contact/forms.py` with the required form fields
 2. Add the form HTTP response POST implementation into `apps/contact/views.py`
 3. Add the `django.core.mail` function to `apps/contact/views.py`
-4. Inject the form into `templates/contact.html` using a for loop that references the Django form class extension in `apps/contact/forms.py`
-5. Add an `EMAIL_BACKEND` setting to settings.py. There are many different options, that used for this project prints the email to the console rather than actually sending.
-6. Add `DEFAULT_FROM_EMAIL` setting to settings.py
+4. Add the website settings to `apps/contact/views.py`
+5. Inject the form into `templates/contact.html` using a for loop that references the Django form class extension in `apps/contact/forms.py`
+6. Add an `EMAIL_BACKEND` setting to settings.py. There are many different options, that used for this project prints the email to the console rather than actually sending.
+7. Add `DEFAULT_FROM_EMAIL` setting to settings.py
 
