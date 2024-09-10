@@ -58,6 +58,9 @@ The Docker image is going to be pushed to Docker Hub, this will make it a whole 
 1. Run `docker images` to inspect images, observe `hackershack-website-tutorial`
 2. Create an account on Docker Hub if one hasn't been created already
 3. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
+4. Tag the latest image with a version. run `docker tag hackershack-website-tutorial:latest acolemandocker/hackershack-website-tutorial:v0.0.3` Note the version name and remote repo used in the name
+5. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`3
+
 
 
 
