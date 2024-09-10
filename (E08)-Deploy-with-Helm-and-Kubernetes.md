@@ -63,7 +63,9 @@ The Docker image is going to be pushed to Docker Hub, this will make it a whole 
 
 1. Run `docker images` to inspect images, observe `hackershack-website-tutorial`
 2. Tag the latest image with a version. run `docker tag hackershack-website-tutorial:latest acolemandocker/hackershack-website-tutorial:v0.0.3` Note the version name and remote repo used in the name
-3. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`3
+3. Run `docker images` to inspect images, observe the new repo with new tag `acolemandocker/hackershack-website-tutorial`
+4. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`
+5. Observe the repo in Docker Hub
 
 
 
