@@ -11,5 +11,7 @@
 
 ## Create the form
 
-1. Extend the Django forms class in `apps/contact/forms.py` with the form fields
-2. Import the form created above into `apps/contact/views.py`
+1. Extend the Django forms class in `apps/contact/forms.py` with the required form fields
+2. Add the form HTTP response into `apps/contact/views.py`
+3. Inject the form into `templates/contact.html` using a for loop that references the Django form class extension in `apps/contact/forms.py`
+
