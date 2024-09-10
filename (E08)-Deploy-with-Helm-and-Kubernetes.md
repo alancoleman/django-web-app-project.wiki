@@ -28,7 +28,7 @@ Contains various yaml files
 * `hpa.yaml` - Horizontal Pod Autoscaling. Set to false by default in values.yaml
 * `ingress.yaml` - Sets DNS Routing rules, a hostname can be defined here
 * `service.yaml` - Defines a Kubernetes service name that can be hit in the cluster. If several different services are running in the cluster they can be referenced by this service name
-* serviceaccount.yaml - Gives pods permissions to act within the cluster
+* `serviceaccount.yaml` - Gives pods permissions to act within the cluster
 
 
 
