@@ -32,12 +32,23 @@ Contains various yaml files
 
 ## Create a Kubernetes pod
 
+### Create pod
+
 1. Open `helm/django-website/values.yaml`
 2. Observe the `image:repsoitory` name, this is the Docker image that has been specified for the service about to be created. As it stands this Helm chart will deploy with an `nginx` image
 3. Navigate to the root of the project in the terminal if not already there
 4. Run `helm upgrade --install  django-tutorial ./helm/django-website` --install will install if the chart is not available. django-tutorial will be the name prefix for all of the resources created
 5. Run `kubectl get pod` to see the pod, which may or may not be running straight away
-6. 
+
+### Port pod forward
+
+Map the local port to the port running on the pod.
+
+1. Run `kubectl port-forward django-tutorial-django-website-5b8d88fc9f-5pch2 8080:80`
+
+In the above command the local port 8080 is mapped to the port running on the pod. The pod container port can be located in `helm/django-website/templates/deployment.yaml`. The value may be referenced to `helm/django-website/values.yaml` 
+
+
 
 
 
