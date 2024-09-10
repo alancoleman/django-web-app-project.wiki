@@ -51,6 +51,15 @@ In the above command the local port 8080 is mapped to the port running on the po
 
 3. Kill the port forward with CTRL + C
 
+## Upload Docker image to a Docker Hub repo
+
+The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster.
+
+1. Run `docker images` to inspect images, observe `hackershack-website-tutorial`
+2. Create an account on Docker Hub if one hasn't been created already
+3. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
+
+
 
 
 
