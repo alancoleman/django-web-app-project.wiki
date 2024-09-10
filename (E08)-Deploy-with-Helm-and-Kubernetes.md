@@ -36,6 +36,8 @@ Contains various yaml files
 2. Observe the `image:repsoitory` name, this is the Docker image that has been specified for the service about to be created. As it stands this Helm chart will deploy with an `nginx` image
 3. Navigate to the root of the project in the terminal if not already there
 4. Run `helm upgrade --install  django-tutorial ./helm/django-website` --install will install if the chart is not available. django-tutorial will be the name prefix for all of the resources created
+5. Run `kubectl get pod` to see the pod, which may or may not be running straight away
+6. 
 
 
 
