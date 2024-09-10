@@ -24,10 +24,10 @@ Contains values for your configuration that can be changed depending on where yo
 ### Templates directory
 
 Contains various yaml files
-* deployment.yaml is a configuration on how you want to deploy your application, the number or replicas of pods etc
-* hpa.yaml - Horizontal Pod Autoscaling. Set to false by default in values.yaml
-* ingress.yaml - Sets DNS Routing rules, a hostname can be defined here
-* service.yaml - Defines a Kubernetes service name that can be hit in the cluster. If several different services are running in the cluster they can be referenced by this service name
+* `deployment.yaml` is a configuration on how you want to deploy your application, the number or replicas of pods etc
+* `hpa.yaml` - Horizontal Pod Autoscaling. Set to false by default in values.yaml
+* `ingress.yaml` - Sets DNS Routing rules, a hostname can be defined here
+* `service.yaml` - Defines a Kubernetes service name that can be hit in the cluster. If several different services are running in the cluster they can be referenced by this service name
 
 
 
