@@ -30,6 +30,13 @@ Contains various yaml files
 * `service.yaml` - Defines a Kubernetes service name that can be hit in the cluster. If several different services are running in the cluster they can be referenced by this service name
 * `serviceaccount.yaml` - Gives pods permissions to act within the cluster
 
+## Create a Kubernetes pod
+
+1. Open `helm/django-website/values.yaml`
+2. Observe the `image:repsoitory` name, this is the Docker image that has been specified for the service about to be created. As it stands this Helm chart will deploy with an `nginx` image
+3. Navigate to the root of the project in the terminal if not already there
+4. Run `helm upgrade --install  django-tutorial ./helm/django-website` --install will install if the chart is not available. django-tutorial will be the name prefix for all of the resources created
+
 
 
 
