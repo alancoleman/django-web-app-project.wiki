@@ -7,3 +7,29 @@
 
 ### Helm
 * Install Helm, for templating Kubernetes resource configuration  https://helm.sh/docs/intro/install/
+
+## Create Kubernetes resource definitions
+### Helm
+1. `mkdir helm` and `cd helm`
+2. Create a Helm chart, which is a collection of Kubernetes resources: `helm create django-website`
+
+### chart.yaml
+
+The main configuration for your chart
+
+### values.yaml
+
+Contains values for your configuration that can be changed depending on where you want to deploy the application.
+
+### Templates directory
+
+Contains various yaml files
+* deployment.yaml is a configuration on how you want to deploy your application, the number or replicas of pods etc
+* hpa.yaml - Horizontal Pod Autoscaling. Set to false by default in values.yaml
+* ingress.yaml - Sets DNS Routing rules, a hostname can be defined here
+* service.yaml - Defines a Kubernetes service name that can be hit in the cluster. If several different services are running in the cluster they can be referenced by this service name
+
+
+
+
+
