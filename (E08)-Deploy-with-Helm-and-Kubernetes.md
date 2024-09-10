@@ -51,15 +51,19 @@ In the above command the local port 8080 is mapped to the port running on the po
 
 3. Kill the port forward with CTRL + C
 
+## Prepare Docker Hub
+
+1. Create an account on Docker Hub if one hasn't been created already
+2. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
+3. Login locally to Docker hub. Can be a bit fiddly on Linux. Here is the official documentation: https://docs.docker.com/desktop/get-started/
+
 ## Upload Docker image to a Docker Hub repo
 
 The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster.
 
 1. Run `docker images` to inspect images, observe `hackershack-website-tutorial`
-2. Create an account on Docker Hub if one hasn't been created already
-3. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
-4. Tag the latest image with a version. run `docker tag hackershack-website-tutorial:latest acolemandocker/hackershack-website-tutorial:v0.0.3` Note the version name and remote repo used in the name
-5. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`3
+2. Tag the latest image with a version. run `docker tag hackershack-website-tutorial:latest acolemandocker/hackershack-website-tutorial:v0.0.3` Note the version name and remote repo used in the name
+3. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`3
 
 
 
