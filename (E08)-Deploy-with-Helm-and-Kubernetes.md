@@ -59,7 +59,7 @@ In the above command the local port 8080 is mapped to the port running on the po
 
 ## Upload Docker image to a Docker Hub repo
 
-The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster.
+The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster. Whilst it is possible to reference Docker images from a local machine, referencing from Hub is more appropriate for production.
 
 1. Run `docker images` to inspect images, observe `hackershack-website-tutorial`
 2. Tag the latest image with a version. run `docker tag hackershack-website-tutorial:latest acolemandocker/hackershack-website-tutorial:v0.0.3` Note the version name and remote repo used in the name
