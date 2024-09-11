@@ -75,8 +75,17 @@ This will remove all resources created for that release and prevent any conflict
 
 ## Create a Docker Hub credentials secret
 
+
 1. Run `kubectl create secret docker-registry regcred --docker-server=https://index.docker.io/v2/ --docker-username=USERNAME --docker-password=PASSWORD --docker-email=EMAIL`
 2. Run `kubectl get secret` to observe the secret
+
+## Get deployment to use secret in order to authenticate with Docker
+
+1. Open `django-website/helm/django-website/templates/deployment.yaml`
+2. Locate the `imagePullSecrets:` templated value
+3. Open  `django-website/helm/django-website/values.yaml`
+4. Locate imagePullSecrets: []
+5. Add a new value in the array `imagePullSecrets: ["regcred"]`
 
 
 Ensure that the Docker Kubernetes cluster has the credentials to pull that image
