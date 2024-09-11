@@ -134,6 +134,8 @@ The makefile that has been updated with the start-server command isn't in the Do
 5. Run `helm upgrade --install django-tutorial ./helm/django-website`
 6. Observe the new pod by running `kubectl get pods`
 
+Note: If building the production image, ensure that the `Makefile` is copied in `Dockerfile`. It will be automatically copied with everything in the dev build, however production explicitly determines what is copied.
+
 
 
 
