@@ -57,7 +57,7 @@ In the above command the local port 8080 is mapped to the port running on the po
 2. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
 3. Login locally to Docker hub. Can be a bit fiddly on Linux. Here is the official documentation: https://docs.docker.com/desktop/get-started/
 
-## Tag and upload Docker image to a Docker Hub repo
+### Tag and upload Docker image to a Docker Hub repo
 
 The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster. Whilst it is possible to reference Docker images from a local machine, referencing from Hub is more appropriate for production.
 
@@ -103,7 +103,7 @@ This will remove all resources created for that release and prevent any conflict
 4. Open `django-website/helm/django-website/templates/deployment.yaml`
 5. Update `template:spec:containers:command` with `make` and the `start-server` command
 
-## A dry run before deployment
+### A dry run before deployment
 
 A dry run will attempt to push the Helm release into the Kubernetes cluster, but will stop short of actually doing it. A dry run outputs the generated yaml files.
 
