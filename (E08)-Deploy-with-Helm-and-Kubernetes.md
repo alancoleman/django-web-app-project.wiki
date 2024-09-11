@@ -108,6 +108,13 @@ This will remove all resources created for that release and prevent any conflict
 A dry run will attempt to push the Helm release into the Kubernetes cluster, but will stop short of actually doing it. A dry run outputs the generated yaml files.
 
 1. Run `helm upgrade --install --dry-run --debug django-tutorial ./helm/django-website`
+2. Observe the output in the terminal. Note the `imagePullSecrets:` and `containers:command` that was added above
+
+### Rebuild the Docker image
+
+The makefile that has been updated with the start-server command isn't in the Docker image, it requires rebuilding.
+
+1. run make `build-dev` or whatever command is required
 
 
 
