@@ -123,6 +123,7 @@ The makefile that has been updated with the start-server command isn't in the Do
 
 1. Run make `build-dev` or whatever command is required
 2. Run make `push tag=v0.0.4` Login maybe required
+3. Observe the new tagged image in Docker Hub
 
 
 
