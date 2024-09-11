@@ -57,7 +57,7 @@ In the above command the local port 8080 is mapped to the port running on the po
 2. Create a private repo in Docker Hub, in this example it's called: `acolemandocker/hackershack-website-tutorial`
 3. Login locally to Docker hub. Can be a bit fiddly on Linux. Here is the official documentation: https://docs.docker.com/desktop/get-started/
 
-## Upload Docker image to a Docker Hub repo
+## Tag and upload Docker image to a Docker Hub repo
 
 The Docker image is going to be pushed to Docker Hub, this will make it a whole lot easier when to poll the image into the Kubernetes cluster. Whilst it is possible to reference Docker images from a local machine, referencing from Hub is more appropriate for production.
 
