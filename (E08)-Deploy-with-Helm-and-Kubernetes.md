@@ -67,6 +67,16 @@ The Docker image is going to be pushed to Docker Hub, this will make it a whole 
 4. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`
 5. Observe the repo in Docker Hub
 
+## Remove the Helm release created earlier
+
+This will prevent any conflicts
+1. Run `helm delete django-tutorial`
+2. Observe the Kubenetes pod removal by running `kubectl get pod`
+
+
+Ensure that the Docker Kubernetes cluster has the credentials to pull that image
+
+Command to create secret in the Kubernetes cluster
 
 
 
