@@ -69,9 +69,14 @@ The Docker image is going to be pushed to Docker Hub, this will make it a whole 
 
 ## Remove the Helm release created earlier
 
-This will prevent any conflicts
+This will remove all resources created for that release and prevent any conflicts
 1. Run `helm delete django-tutorial`
 2. Observe the Kubenetes pod removal by running `kubectl get pod`
+
+## Create a Docker Hub credentials secret
+
+1. Run `kubectl create secret docker-registry regcred --docker-server=https://index.docker.io/v2/ --docker-username=USERNAME --docker-password=PASSWORD --docker-email=EMAIL`
+2. Run `kubectl get secret` to observe the secret
 
 
 Ensure that the Docker Kubernetes cluster has the credentials to pull that image
