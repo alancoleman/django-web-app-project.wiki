@@ -125,6 +125,14 @@ The makefile that has been updated with the start-server command isn't in the Do
 2. Run make `push tag=v0.0.4` Login maybe required
 3. Observe the new tagged image in Docker Hub
 
+### Update the Kubernetes pod to use the new Docker image
+
+1. Open `django-website/helm/django-website/values.yaml` 
+2. Update `image:tag` with the new tag name
+3. Open `django-website/helm/django-website/Chart.yaml`
+4. Increment the `version` so Helm can update the chart correctly
+5. Run `helm upgrade --install django-tutorial ./helm/django-website`
+6. Observe the new pod by running `kubectl get pods`
 
 
 
