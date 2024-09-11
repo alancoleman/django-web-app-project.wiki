@@ -84,7 +84,7 @@ This will remove all resources created for that release and prevent any conflict
 1. Open `django-website/helm/django-website/templates/deployment.yaml`
 2. Locate the `imagePullSecrets:` templated value
 3. Open  `django-website/helm/django-website/values.yaml`
-4. Locate imagePullSecrets: []
+4. Locate `imagePullSecrets: []`
 5. Add a new value in the array `imagePullSecrets: ["regcred"]`
 
 
