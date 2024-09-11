@@ -67,19 +67,21 @@ The Docker image is going to be pushed to Docker Hub, this will make it a whole 
 4. Push the new Docker image to Docker Hub by running `docker push acolemandocker/hackershack-website-tutorial:v0.0.`
 5. Observe the repo in Docker Hub
 
-## Remove the Helm release created earlier
+## Deploy
+
+### Remove the Helm release created earlier
 
 This will remove all resources created for that release and prevent any conflicts
 1. Run `helm delete django-tutorial`
 2. Observe the Kubenetes pod removal by running `kubectl get pod`
 
-## Create a Docker Hub credentials secret
+### Create a Docker Hub credentials secret
 
 
 1. Run `kubectl create secret docker-registry regcred --docker-server=https://index.docker.io/v2/ --docker-username=USERNAME --docker-password=PASSWORD --docker-email=EMAIL`
 2. Run `kubectl get secret` to observe the secret
 
-## Update deployment to use secret in order to authenticate with Docker
+### Update deployment to use secret in order to authenticate with Docker
 
 1. Open `django-website/helm/django-website/templates/deployment.yaml`
 2. Locate the `imagePullSecrets:` templated value
@@ -87,13 +89,13 @@ This will remove all resources created for that release and prevent any conflict
 4. Locate `imagePullSecrets: []`
 5. Add a new value in the array `imagePullSecrets: ["regcred"]`
 
-## Update deployment to use the image pushed to the Docker Hub repo
+### Update deployment to use the image pushed to the Docker Hub repo
 
 1. Open `django-website/helm/django-website/templates/deployment.yaml`
 2. Locate `image:` and upadate with the Docker Hub repo pushed earlier
 3. Update `image:tag`
 
-## Ensure that the deployment is starting the service properly
+### Ensure that the deployment is starting the service properly
 
 1. Open `django-website/Makefile`
 2. Update tags at the top of the file with relevant variables
@@ -101,10 +103,6 @@ This will remove all resources created for that release and prevent any conflict
 4. Open `django-website/helm/django-website/templates/deployment.yaml`
 5. Update `template:spec:containers:command` with `make` and the `start-server` command
 
-
-Ensure that the Docker Kubernetes cluster has the credentials to pull that image
-
-Command to create secret in the Kubernetes cluster
 
 
 
