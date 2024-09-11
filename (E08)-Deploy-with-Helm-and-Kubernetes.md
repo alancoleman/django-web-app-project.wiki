@@ -103,6 +103,15 @@ This will remove all resources created for that release and prevent any conflict
 4. Open `django-website/helm/django-website/templates/deployment.yaml`
 5. Update `template:spec:containers:command` with `make` and the `start-server` command
 
+## A dry run before deployment
+
+A dry run will attempt to push the Helm release into the Kubernetes cluster, but will stop short of actually doing it. A dry run outputs the generated yaml files.
+
+1. Run `helm upgrade --install --dry-run --debug django-tutorial ./helm/django-website`
+
+
+
+
 
 
 
