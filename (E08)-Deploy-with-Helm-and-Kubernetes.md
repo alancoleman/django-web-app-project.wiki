@@ -136,6 +136,20 @@ The makefile that has been updated with the start-server command isn't in the Do
 
 Note: If building the production image, ensure that the `Makefile` is copied in `Dockerfile`. It will be automatically copied with everything in the dev build, however production explicitly determines what is copied.
 
+## Database
+
+### Add a subchart for PostgreSQL to Helm
+
+1. Open `django-website/helm/django-website/requirements.yaml`
+2. Update `dependencies`
+3. A repository will need to be defined here as it does not come from the default Helm repository. https://github.com/bitnami/charts/blob/main/bitnami/postgresql/Chart.yaml
+4. Navigate into helm/django-website directory
+5. Install the Bitnami PostgreSQl Helm chart by following the instructions in the GitHub repo
+
+
+
+
+
 
 
 
