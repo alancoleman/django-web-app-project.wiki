@@ -146,7 +146,8 @@ Note: If building the production image, ensure that the `Makefile` is copied in 
 4. Observe the new Helm repository list by running `helm repo list`
 5. Observe the Bitnami charts by running `helm search repo bitnami`
 6. Open `django-website/helm/django-website/Chart.yaml`
-7. Add a dependency to chart.yaml, the following example uses PostgreSQL. The version setting is the version of the chart, not the PostgreSQL Version. Note the use of quotes does not seem to make any difference
+7. Add a dependency to chart.yaml, the following example uses PostgreSQL. The version setting is the version of the chart, not the PostgreSQL Version.
+8. The `dependencies:repository` @ setting is a reference to the local repo that was installed above. If there is no local Bitnami helm chart repo then a URL can be used to access the chart directly
 8. Run `helm dep up` to update the Helm dependencies in the project
 9. Observe the new .tgz directory that has been added to the `django-website/helm/django-website/charts` directory. No need to upack this .tgz file
 
