@@ -156,6 +156,15 @@ Additional documentation:
 * https://www.alancoleman.co.uk/blog/2024/09/12/using-bitnami-helm-charts/
 * https://github.com/bitnami/charts/tree/main/bitnami/postgresql
 
+### Enable PostgreSQL
+
+1. Open `django-website/helm/django-website/values.yaml`
+2. Update with PostgreSQL settings
+3. Open `django-website/helm/django-website/templates/_helpers.tpl`
+4. Define the `django-website.db.env`
+5. Note that the host is the release name flag from the Makefile helm-deply command, appended with `-postgresql`
+6. Note the values that are stored in `django-website/helm/django-website/values.yaml`
+
 
 
 
