@@ -150,6 +150,11 @@ Note: If building the production image, ensure that the `Makefile` is copied in 
 8. Run `helm dep up` to update the Helm dependencies in the project
 9. Observe the new .tgz directory that has been added to the `django-website/helm/django-website/charts` directory. No need to upack this .tgz file
 
+Additional documentation:
+
+* https://www.alancoleman.co.uk/blog/2024/09/12/using-bitnami-helm-charts/
+* https://github.com/bitnami/charts/tree/main/bitnami/postgresql
+
 
 
 
