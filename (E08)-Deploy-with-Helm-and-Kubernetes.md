@@ -164,6 +164,7 @@ Additional documentation:
 4. Define the `django-website.db.env`
 5. Note that the host is the release name flag from the Makefile helm-deply command, appended with `-postgresql`
 6. Note the values that are stored in `django-website/helm/django-website/values.yaml`
+7. The values that can be set for this environment are available in the Bitnami charts GitHub page. https://github.com/bitnami/charts/tree/main/bitnami/postgresql
 
 
 
