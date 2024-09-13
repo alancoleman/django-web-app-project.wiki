@@ -140,8 +140,14 @@ Note: If building the production image, ensure that the `Makefile` is copied in 
 
 ### Add a subchart for PostgreSQL to Helm
 
-1. Open `django-website/helm/django-website/requirements.yaml`
-2. Update `dependencies`
+1. Open `django-website/helm/django-website/Chart.yaml`
+2. Update `dependencies`. Note the use of quotes does not seem to make any difference
+3. Observe the Helm repository list by running `helm repo list`
+4. Start by adding the Bitnami chart repository `helm repo add bitnami https://charts.bitnami.com/bitnami`
+5. Observe the new Helm repository list by running `helm repo list`
+6. Observe the Bitnami charts by running `helm search repo bitnami`
+
+
 3. A repository will need to be defined here as it does not come from the default Helm repository. https://github.com/bitnami/charts/blob/main/bitnami/postgresql/Chart.yaml
 4. Navigate into helm/django-website directory
 5. Install the Bitnami PostgreSQl Helm chart by following the instructions in the GitHub repo
