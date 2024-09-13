@@ -166,9 +166,12 @@ Additional documentation:
 6. Note the values that are stored in `django-website/helm/django-website/values.yaml`
 7. The values that can be set for this environment are available in the Bitnami charts GitHub page. https://github.com/bitnami/charts/tree/main/bitnami/postgresql
 8. Some of the values noted above have defaults, however declaring them makes them a little more obvious
+9. Note that the name of the password key is the same as the service
 
+### Inject environment variables into the deployment
 
-
+1. Open `django-website/helm/django-website/templates/deployment.yaml`
+2. Add `env:` to `containers:` and reference the environment definition added to `_helpers.tpl`
 
 
 
