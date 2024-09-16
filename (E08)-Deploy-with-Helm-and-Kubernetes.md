@@ -173,6 +173,11 @@ Additional documentation:
 1. Open `django-website/helm/django-website/templates/deployment.yaml`
 2. Add `env:` to `containers:` and reference the environment definition added to `_helpers.tpl`
 
+### Dry run
+
+1. Move back to the main directory in the terminal
+2. Run `helm upgrade --install --dry-run --debug django-tutorial ./helm/django-website`
+
 
 
 
