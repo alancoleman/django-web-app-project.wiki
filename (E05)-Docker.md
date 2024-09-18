@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - POSTGRES AND DOCKER (E05)
+* https://www.youtube.com/watch?v=ZJ33N3ABIa0
+
 # Create a Docker image
 ## Create a Docker file
 When building an Docker image the process will look for `dockerfile` by default. A different filename can be specified when running a build image command if necessary or required.
