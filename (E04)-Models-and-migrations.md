@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - MODELS AND MIGRATIONS (E04)
+* https://www.youtube.com/watch?v=lCREG7J7JMg&t=1s
+
 ## Additional dependencies
 
 There are two dependencies that can be used to aid development, Black and mypy. These are added to the dev.txt file in the requirements directory.
