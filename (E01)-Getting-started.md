@@ -1,6 +1,6 @@
 ## Hackershack
 * How to make a website with Python and Django - BASICS (E01)
-* https://www.youtube.com/watch?v=MbpROY52R7w
+* https://www.youtube.com/watch?v=rA4X73E_HV0&t=18s
 
 ## pyenv tags in the terminal
 If zsh ("zeesh") is being used in the terminal there is a scrip that needs to be added to the  ~/.zshrc file: \
