@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - LOGIN (E03)
+* https://www.youtube.com/watch?v=Rz6racFuW_Q&t=779s
+
 ## SQLite
 Later on in the process data will be stored in a PostgreSQL database. For now data will be stored locally in a SQLite database that is essentially a file in the directory. Whilst still only a file it can be edited using a GUI like DB Browser for SQLite. The SQLite database starts as empty.
 
