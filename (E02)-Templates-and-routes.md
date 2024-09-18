@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - TEMPLATES AND ROUTES (E02)
+* https://www.youtube.com/watch?v=MbpROY52R7w
+
 ## views
 
 ## Urls
