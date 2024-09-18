@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - POSTGRES AND DOCKER (E05)
+* https://www.youtube.com/watch?v=ZJ33N3ABIa0
+
 The data needs to be moved to a database that can sit outside of the codebase, otherwise the data may not persist when containers are created and destroyed. Also, a file database will not handle multiple connections that well.
 
 Swapping Sqlite out for PostgreSQL is fairly simple.
