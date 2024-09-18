@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - STATIC FRONTEND ASSETS (E06)
+* https://www.youtube.com/watch?v=rzEXSEkS8gM
+
 # Bootstrap
 https://getbootstrap.com/
 
