@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - BUILD A CONTACT PAGE WITH DJANGO FORMS (E07)
+* https://www.youtube.com/watch?v=94ylwr2r3Hs
+
 ## Create a new app
 
 1. Create a `contact` folder in the `apps` directory
