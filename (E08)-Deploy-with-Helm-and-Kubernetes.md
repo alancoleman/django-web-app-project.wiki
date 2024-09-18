@@ -1,3 +1,7 @@
+## Hackershack
+* How to make a website with Python and Django - DEPLOY AN APPLICATION WITH HELM AND KUBERNETES (E08)
+* https://www.youtube.com/watch?v=CELsEhInIEc&t=1413s
+
 ## Install software
 
 ### Kubernetes
